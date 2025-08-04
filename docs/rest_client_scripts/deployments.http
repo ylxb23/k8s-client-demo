@@ -1,0 +1,7 @@
+@host=192.168.87.40
+@port=8080
+
+# 获取所有pod
+@namespace=all
+
+GET http://{{host}}:{{port}}/deployments?namespace={{namespace}}&app={{app}} HTTP/1.1
